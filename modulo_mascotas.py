@@ -90,9 +90,14 @@ def agregar_mascota():
     listar_mascotas.append(mascota)
     print("<<mascota agregado exitosamente>>")
 
-def buscar_mascota():
-    pass
-
+def buscar_mascota(nombre):
+    # m es el indice (0, 1, 2, 3...)
+    #recorro la lista de mascotas
+    for m in range(len(listar_mascotas)):
+        if listar_mascotas[m]["nombre"] == nombre:
+            return m
+    return -1
+    
 def eliminar_mascota():
     pass
 

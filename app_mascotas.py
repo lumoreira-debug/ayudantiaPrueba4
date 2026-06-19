@@ -8,9 +8,18 @@ while True:
     
     match (opcion):
         case 1:
-            pass
+            print("---AGREGAR MASCOTA---")
+            ma.agregar_mascota()
+            
         case 2:
-            pass
+            nombre=input("----Ingrese mascota a buscar por su nombre----\n")
+            posicion =ma.buscar_mascota(nombre)
+            if ma.buscar_mascota(nombre) != -1:
+                print(f"Mascota encontrada en la posicion {posicion}")
+                print(ma.listar_mascotas[posicion])
+            else:
+                print("NO se encontro ninguna mascota con ese nombre")
+            ma.pausar()
         case 3:
             pass
         case 4:
